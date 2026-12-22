@@ -1,7 +1,7 @@
 ---
 name: ui-constraints
 description: "Restrained, conventional UI design constraints. Use when writing or modifying any UI: pages, components, CSS, layout and spacing, icons, buttons, forms, modals, drawers, tables, theming and dark mode, motion, empty/loading/error states. Covers visual hierarchy, action tiers, icon metaphors, motion rules, and a pre-delivery self-check. 中文场景同样适用：编写或修改任何界面代码时使用——页面、组件、样式、布局与间距、图标、表单、弹窗与抽屉、表格、主题与暗色模式、动效与状态。"
-license: MIT
+license: LicenseRef-MITNC-1.0
 metadata:
   author: aloniacode
   version: 1.0.0

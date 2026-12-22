@@ -3,7 +3,7 @@
 An agent skill that keeps generated UI restrained, conventional, and consistent with the
 codebase it lands in.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-blue)](https://agentskills.io)
 
 [中文文档](./README.zh-CN.md)
@@ -111,4 +111,4 @@ entire job is to stand out.
 
 ## License
 
-MIT
+[MITNC-1.0](./LICENSE) (MIT + NO CLAUDE License)

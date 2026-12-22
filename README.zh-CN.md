@@ -2,7 +2,7 @@
 
 一个 Agent Skill，用于约束生成的 UI 保持**收敛、克制、常规**，并与所在代码库保持一致。
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](./LICENSE)
 [![Agent Skills](https://img.shields.io/badge/Agent%20Skills-SKILL.md-blue)](https://agentskills.io)
 
 [English](./README.md)
@@ -85,4 +85,4 @@ Skill 的激活依赖语义匹配，是概率性的。而 UI 约束属于"漏了
 
 ## 许可证
 
-MIT
+[MITNC-1.0](./LICENSE)（MIT + NO CLAUDE License）
